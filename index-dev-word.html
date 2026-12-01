@@ -558,7 +558,7 @@ function addMessage(text, role) {
 }
 
 // ─── Documents : ===DOCUMENT : titre=== ... ===FIN=== → encadré + bouton Word ───
-const DOC_RE = /^[ \t]*===\s*DOCUMENT\s*:?\s*(.*?)\s*===[ \t]*\r?\n([\s\S]*?)(?:\r?\n[ \t]*===\s*FIN(?:\s*DOCUMENT)?\s*===[ \t]*(?=\r?\n|$)|(?![\s\S]))/gim;
+const DOC_RE = /^[ \t*`]*===\s*DOCUMENT\s*:?\s*(.*?)\s*===[ \t*`]*\r?\n([\s\S]*?)(?:\r?\n[ \t*`]*===\s*FIN(?:\s*DOCUMENT)?\s*===[ \t*`]*(?=\r?\n|$)|(?![\s\S]))/gim;
 
 function renderAssistant(div, text) {
   let last = 0, m, html = '';
